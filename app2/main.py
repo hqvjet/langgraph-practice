@@ -29,7 +29,7 @@ graph.add_edge('route_node', END)
 
 app = graph.compile()
 
-save_architecture(app)
+save_architecture(app, filename='app2_architecture.png')
 
 res = app.invoke({'x': 2.3})
 print(res['result'])

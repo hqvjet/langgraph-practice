@@ -16,7 +16,7 @@ graph.add_edge('third', END)
 
 app = graph.compile()
 
-save_architecture(app)
+save_architecture(app, filename='app1_architecture.png')
 
 result = app.invoke({'name': 'Bob', 'age': 30, 'skills': ['Python', 'LangGraph', 'Machine Learning']})
 

@@ -32,7 +32,7 @@ graph.add_edge('s3_uploader', 'orchestrator')
 
 app = graph.compile()
 
-save_architecture(app)
+save_architecture(app, filename='app3_architecture.png')
 
 user_input = 'ai là người sáng tạo ra python ?'
 app.invoke({"messages": [{"role": "user", "content": user_input}]})
